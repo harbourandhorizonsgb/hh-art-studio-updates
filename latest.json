@@ -1,0 +1,10 @@
+{
+  "version": "6.1",
+  "build": "202611232041",
+  "url": "https://raw.githubusercontent.com/harbourandhorizonsgb/hh-art-studio-updates/main/Harbour_Horizons_Art_Studio.exe",
+  "sha256": "532eae609b7549ed9dea48ced17a8a435a17f2b7e3c171ab40fe1d6b30c3150e",
+  "notes": "Build 23Nov-2041",
+  "box_url": "https://raw.githubusercontent.com/harbourandhorizonsgb/hh-art-studio-updates/main/hhbox-linux-amd64",
+  "box_sha256": "8aac181da028ff28b558ad4d55231443c1c93bbb1f12156772d9f228192798d0",
+  "box_build": "202612031210"
+}
